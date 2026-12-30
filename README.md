@@ -2,6 +2,8 @@
 
 Educational 52-card shuffle from chained sha256 sub-seeds with MAX_REJECTS. Pure TypeScript.
 
+Modulus `2` keeps the last uint32 as index `1`. Modulus `52` rejects it. Sixteen rejects stop the shuffle before a seventeenth hash. [SIXTEEN-REJECTS.md](SIXTEEN-REJECTS.md).
+
 | Doc | Role |
 | --- | --- |
 | [EDUCATION.md](EDUCATION.md) | Beginner → masterclass |
